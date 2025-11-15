@@ -1,0 +1,144 @@
+[
+    {
+        "id": 1,
+        "title": "PlayStation 5 Console",
+        "price": 499.99,
+        "description": "Experience lightning-fast loading with an ultra-high-speed SSD, deeper immersion with support for haptic feedback, adaptive triggers, and 3D Audio, and an all-new generation of incredible PlayStation games.",
+        "category": "Gaming Consoles",
+        "image": "https://bjs.scene7.com/is/image/bjs/304838?$bjs-Zoom$"
+    },
+    {
+        "id": 2,
+        "title": "PlayStation DualSense Wireless Controller",
+        "price": 69.99,
+        "description": "Discover a deeper, highly immersive gaming experience with the innovative PlayStation DualSense controller, featuring haptic feedback, adaptive triggers, and a built-in microphone.",
+        "category": "Gaming Accessories",
+        "image": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-controller-product-thumbnail-01-en-14sep21?$facebook$"
+    },
+    {
+        "id": 3,
+        "title": "PlayStation 5 Digital Edition",
+        "price": 399.99,
+        "description": "Enjoy next-gen gaming without a disc drive with the PlayStation 5 Digital Edition.",
+        "image": "https://btech.com/cdn-cgi/image/quality=50,format=auto/media/catalog/product/cache/8e279240a6612e9579d3be696bac1c07/6/1/61jbcra_7gl._sl1500__1.jpg"
+    },
+    {
+        "id": 4,
+        "title": "PlayStation DualShock 4 Charging Station",
+        "price": 29.99,
+        "description": "Charge and store your DualShock 4 controllers with this convenient charging station.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/71BWcOhDITL.jpg"
+    },
+    {
+        "id": 5,
+        "title": "PlayStation 5 Game: 'The Last of Us Part II'",
+        "price": 59.99,
+        "description": "Experience a captivating post-apocalyptic journey in this highly acclaimed PlayStation 5 game.",
+        "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6568/6568839_sd.jpg;maxHeight=640;maxWidth=550"
+    },
+    {
+        "id": 6,
+        "title": "PlayStation Pulse 3D Wireless Headset",
+        "price": 99.99,
+        "description": "Immerse yourself in 3D audio and enjoy crystal-clear communication with this wireless headset.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/71ITKH6K-UL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 7,
+        "title": "PlayStation 4 Game: 'Ghost of Tsushima'",
+        "price": 49.99,
+        "description": "Embark on an epic samurai adventure in feudal Japan with this PlayStation 4 game.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/81ycygHeWaS._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 8,
+        "title": "PlayStation 5 HD Camera",
+        "price": 59.99,
+        "description": "Capture yourself in smooth, sharp full-HD video with the PlayStation 5 HD Camera.",
+        "image": "https://gmedia.playstation.com/is/image/SIEPDC/hd-camera-product-thumbnail-01-en-14sep21?$facebook$"
+    },
+    {
+        "id": 9,
+        "title": "PlayStation 5 Game: 'Returnal'",
+        "price": 69.99,
+        "description": "Experience a mind-bending, action-packed adventure on a hostile alien planet in this PlayStation 5 game.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/91Q3ekPCg+L._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 10,
+        "title": "PlayStation 4 Pro Limited Edition",
+        "price": 499.99,
+        "description": "Own a special limited edition PlayStation 4 Pro console with unique design and enhanced performance.",
+        "image": "https://m.media-amazon.com/images/I/61oHPPd9ZbL.jpg"
+    },
+    {
+        "id": 11,
+        "title": "PlayStation 5 Media Remote",
+        "price": 29.99,
+        "description": "Control your entertainment with ease using the PlayStation 5 Media Remote.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/613Ot5vWzAL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 12,
+        "title": "PlayStation 4 Game: 'God of War'",
+        "price": 19.99,
+        "description": "Unleash the fury of Kratos in this critically acclaimed PlayStation 4 game.",
+        "image": "https://i5.walmartimages.com/seo/God-of-War-PlayStation-4_afd341a0-735f-43b0-b917-07f3bd14622a_2.46f3410af681994543dddb67ec00ad4b.jpeg"
+    },
+    {
+        "id": 13,
+        "title": "PlayStation 5 Game: 'Astro's Playroom'",
+        "price": 22.00,
+        "description": "Explore the exciting world of Astro in this charming and delightful PlayStation 5 game.",
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202010/2012/T3h5aafdjR8k7GJAG82832De.png"
+    },
+    {
+        "id": 14,
+        "title": "PlayStation 4 Game: 'Uncharted 4: A Thief's End'",
+        "price": 39.99,
+        "description": "Join Nathan Drake on a thrilling adventure in this action-packed PlayStation 4 game.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/71+qyM4t4+L.jpg"
+    },
+    {
+        "id": 15,
+        "title": "PlayStation 5 DualSense Charging Station",
+        "price": 29.99,
+        "description": "Charge up to two DualSense wireless controllers simultaneously with this charging station.",
+        "image": "https://i0.wp.com/sygnifictech.com/wp-content/uploads/2021/03/PS5-CS-3.jpg?fit=1400%2C1182&ssl=1"
+    },
+    {
+        "id": 16,
+        "title": "PlayStation 4 Game: 'Bloodborne'",
+        "price": 19.99,
+        "description": "Face your fears and uncover the secrets of Yharnam in this challenging PlayStation 4 game.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/710ZADg0wbL.jpg"
+    },
+    {
+        "id": 17,
+        "title": "PlayStation 5 Game: 'Final Fantasy VII Remake Intergrade'",
+        "price": 69.99,
+        "description": "Relive the iconic story of Cloud Strife and join him on his journey through Midgar in this enhanced PlayStation 5 version of the beloved RPG.",
+        "image": "https://m.media-amazon.com/images/W/MEDIAX_792452-T2/images/I/81W8CAno24L._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 18,
+        "title": "PlayStation Plus Subscription (1 Month)",
+        "price": 9.99,
+        "description": "Unlock online multiplayer, free monthly games, and exclusive discounts with a PlayStation Plus subscription.",
+        "image": "https://cdn.cdkeys.com/700x700/media/catalog/product/p/l/playstation-plus-1-month-subscription-cover-cdkeys-uk.jpg"
+    },
+    {
+        "id": 19,
+        "title": "PlayStation 5 Game: 'Deathloop'",
+        "price": 59.99,
+        "description": "Break the time loop in this stylish and mind-bending PlayStation 5 game from Arkane Studios.",
+        "image": "https://www.iexgames.com/media/catalog/product/cache/008f1151985d5a2a1bb48579ea9a2f1c/d/e/deathloop-ps5.jpg"
+    },
+    {
+        "id": 20,
+        "title": "PlayStation 4 Game: 'The Witcher 3: Wild Hunt'",
+        "price": 29.99,
+        "description": "Embark on a vast open-world adventure as Geralt of Rivia in this critically acclaimed PlayStation 4 game.",
+        "image": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/8723/8723069_sd.jpg"
+    }
+]
